@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall — Keeper's Duel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="river" aria-hidden="true"></div>
+  <div id="lanterns" aria-hidden="true"></div>
+  <header id="topbar">
+    <div class="brand"><span class="brand-mark">✦</span> LANTERNFALL <span class="brand-sub">Keeper's Duel</span></div>
+    <div id="event-strip" title="This week's river events"></div>
+    <div id="wallet"></div>
+    <nav id="topnav">
+      <button data-nav="map">Map</button>
+      <button data-nav="collection">Collection</button>
+      <button data-nav="market">Market</button>
+      <button data-nav="help">Help</button>
+      <button id="sound-btn" title="Toggle sound">♪ On</button>
+    </nav>
+  </header>
+  <main id="screen"></main>
+  <div id="floaters" aria-hidden="true"></div>
+  <div id="toast" role="status"></div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
